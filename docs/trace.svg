@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="376" viewBox="0 0 1120 376" role="img" aria-labelledby="title desc">
+  <title id="title">CasePeel replay of a PyBot time conversion issue</title>
+  <desc id="desc">A passing 3:20pm input becomes a failing 3:40pm input. CasePeel reduces it to 3:30pm. The expected time in Delhi is 9pm. PyBot answered 8.60pm.</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#32534b"/></pattern>
+    <style>
+      text{font-family:'Helvetica Neue',Arial,sans-serif;fill:#f5f5e9}
+      .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;font-size:19px;letter-spacing:1px}
+      .label{font-size:18px;font-weight:600;letter-spacing:2px;fill:#a9c1b6}
+      .time{font-size:46px;font-weight:700;letter-spacing:-1.5px}
+      .ref{fill:#99efc1}
+      .out{fill:#ffad85}
+      .arrows{fill:none;stroke:#84a79b;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+      @media(prefers-reduced-motion:no-preference){.pulse{animation:fade 5s ease-in-out infinite}@keyframes fade{0%,30%,100%{opacity:.25}50%,85%{opacity:1}}}
+    </style>
+  </defs>
+  <rect width="1120" height="376" rx="24" fill="#102c28"/>
+  <path d="M780 0h316q24 0 24 24v212H780z" fill="url(#dots)" opacity=".7"/>
+  <g transform="translate(44 32)">
+    <path d="M0 20A20 20 0 0 1 40 20Z" fill="#99efc1"/>
+    <path d="M0 24H40A20 20 0 0 1 0 24Z" fill="#ffad85" transform="rotate(-26 40 24) translate(2 -2) scale(.86)"/>
+    <text x="59" y="33" font-size="34" font-weight="700" letter-spacing="-1.3">CasePeel</text>
+    <text x="1032" y="30" text-anchor="end" class="mono" style="fill:#c5d6cb">PYBOT   /   UK → DELHI</text>
+    <g transform="translate(0 92)">
+      <text class="label ref" y="18">01   PASSING SEED</text>
+      <text class="time" y="83">3:20 pm</text>
+      <text x="385" class="label" y="18">02   FIRST FAILURE</text>
+      <text class="time" x="385" y="83">3:40 pm</text>
+      <rect x="745" y="-16" width="287" height="130" rx="16" fill="#20443b"/>
+      <rect class="pulse" x="745" y="-16" width="287" height="130" rx="16" fill="none" stroke="#ffad85" stroke-width="2.5"/>
+      <text x="770" class="label out" y="18">03   REDUCED</text>
+      <text class="time" x="770" y="83">3:30 pm</text>
+      <path class="arrows" d="M246 49H328m-12-12 12 12-12 12M623 49H705m-12-12 12 12-12 12"/>
+    </g>
+    <path d="M0 246H1032" stroke="#43615b"/>
+    <text y="304" class="mono">EXPECTED</text><text x="142" y="306" font-size="34" font-weight="700" class="ref">9 pm</text>
+    <text x="385" y="304" class="mono">RETURNED</text><text x="527" y="306" font-size="34" font-weight="700" class="out">8.60 pm</text>
+    <text x="1032" y="303" text-anchor="end" class="mono" style="fill:#ffad85">+30 MIN CARRY</text>
+  </g>
+</svg>

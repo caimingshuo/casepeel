@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "casepeel"
+version = "0.1.0"
+description = "Turn passing examples into small, reproducible Python regression tests."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "caimingshuo"}]
+license = "MIT"
+keywords = ["testing", "regression-testing", "differential-testing", "shrinking"]
+dependencies = []
+
+[project.scripts]
+casepeel = "casepeel.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/caimingshuo/casepeel"
+Issues = "https://github.com/caimingshuo/casepeel/issues"
+
+[tool.setuptools]
+packages = ["casepeel"]
+
+[tool.ruff]
+line-length = 96
+target-version = "py39"
