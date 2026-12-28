@@ -4,9 +4,11 @@
 
 [中文说明](docs/zh.md) · [How it works](#how-it-works) · [Contributing](CONTRIBUTING.md) · [MIT](LICENSE)
 
-![PyBot replay. A passing 3:20 pm seed led to a failure at 3:40 pm, reduced to 3:30 pm. The expected answer was 9 pm. PyBot returned 8.60 pm.](docs/trace.svg)
+<p align="center">
+  <a href="docs/clocks.md"><img src="docs/clocks.webp" width="510" alt="Three clock bug replays. Old PyBot produces 8.60pm, Babel reads midnight as noon and Arrow fails to round into a new year."></a>
+</p>
 
-The picture shows a [replay of a known Hugging Face PyBot bug](docs/pybot.md). Three passing examples were enough to reach the minute that triggered a missing carry.
+[**Replay the three clock bugs**](docs/clocks.md) · We started with nine passing examples. CasePeel reproduced known issues in older versions of PyBot, Babel and Arrow. See the exact inputs, reference functions and results before and after the fixes.
 
 ## Try it in 30 seconds
 

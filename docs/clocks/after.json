@@ -1,0 +1,208 @@
+{
+  "phase": "after",
+  "versions": {
+    "babel": "2.19.0",
+    "arrow": "0.14.6",
+    "casepeel": "0.1.0",
+    "pybot": "6f191eddbcfd1d43fe2c9fed1080586900c0b0f8"
+  },
+  "runs": {
+    "PyBot": {
+      "seeds": [
+        0,
+        10,
+        20
+      ],
+      "search": {
+        "tried": 11,
+        "skipped": 1,
+        "seeds_checked": 3,
+        "seed": null,
+        "first": null,
+        "difference": null,
+        "reductions": 0
+      },
+      "trace": [
+        {
+          "input": 0,
+          "actual": "3:00pm here is 8.30pm in Delhi.",
+          "expected": "3:00pm here is 8.30pm in Delhi."
+        },
+        {
+          "input": 10,
+          "actual": "3:10pm here is 8.40pm in Delhi.",
+          "expected": "3:10pm here is 8.40pm in Delhi."
+        },
+        {
+          "input": 20,
+          "actual": "3:20pm here is 8.50pm in Delhi.",
+          "expected": "3:20pm here is 8.50pm in Delhi."
+        },
+        {
+          "input": 1,
+          "actual": "3:01pm here is 8.31pm in Delhi.",
+          "expected": "3:01pm here is 8.31pm in Delhi."
+        },
+        {
+          "input": 9,
+          "actual": "3:09pm here is 8.39pm in Delhi.",
+          "expected": "3:09pm here is 8.39pm in Delhi."
+        },
+        {
+          "input": 19,
+          "actual": "3:19pm here is 8.49pm in Delhi.",
+          "expected": "3:19pm here is 8.49pm in Delhi."
+        },
+        {
+          "input": 11,
+          "actual": "3:11pm here is 8.41pm in Delhi.",
+          "expected": "3:11pm here is 8.41pm in Delhi."
+        },
+        {
+          "input": 21,
+          "actual": "3:21pm here is 8.51pm in Delhi.",
+          "expected": "3:21pm here is 8.51pm in Delhi."
+        },
+        {
+          "input": 40,
+          "actual": "3:40pm here is 9.10pm in Delhi.",
+          "expected": "3:40pm here is 9.10pm in Delhi."
+        },
+        {
+          "input": 5,
+          "actual": "3:05pm here is 8.35pm in Delhi.",
+          "expected": "3:05pm here is 8.35pm in Delhi."
+        }
+      ],
+      "sweep": {
+        "start": 0,
+        "stop_exclusive": 60,
+        "count": 60,
+        "differences": []
+      }
+    },
+    "Babel": {
+      "seeds": [
+        2,
+        4,
+        6
+      ],
+      "search": {
+        "tried": 11,
+        "skipped": 2,
+        "seeds_checked": 3,
+        "seed": null,
+        "first": null,
+        "difference": null,
+        "reductions": 0
+      },
+      "trace": [
+        {
+          "input": 2,
+          "actual": "02:00",
+          "expected": "02:00"
+        },
+        {
+          "input": 4,
+          "actual": "04:00",
+          "expected": "04:00"
+        },
+        {
+          "input": 6,
+          "actual": "06:00",
+          "expected": "06:00"
+        },
+        {
+          "input": 1,
+          "actual": "01:00",
+          "expected": "01:00"
+        },
+        {
+          "input": 3,
+          "actual": "03:00",
+          "expected": "03:00"
+        },
+        {
+          "input": 5,
+          "actual": "05:00",
+          "expected": "05:00"
+        },
+        {
+          "input": 7,
+          "actual": "07:00",
+          "expected": "07:00"
+        },
+        {
+          "input": 8,
+          "actual": "08:00",
+          "expected": "08:00"
+        },
+        {
+          "input": 12,
+          "actual": "00:00",
+          "expected": "00:00"
+        }
+      ],
+      "sweep": {
+        "start": 1,
+        "stop_exclusive": 13,
+        "count": 12,
+        "differences": []
+      }
+    },
+    "Arrow": {
+      "seeds": [
+        1,
+        2,
+        4
+      ],
+      "search": {
+        "tried": 8,
+        "skipped": 2,
+        "seeds_checked": 3,
+        "seed": null,
+        "first": null,
+        "difference": null,
+        "reductions": 0
+      },
+      "trace": [
+        {
+          "input": 1,
+          "actual": "2026-12-31T23:59:59.900000",
+          "expected": "2026-12-31T23:59:59.900000"
+        },
+        {
+          "input": 2,
+          "actual": "2026-12-31T23:59:59.990000",
+          "expected": "2026-12-31T23:59:59.990000"
+        },
+        {
+          "input": 4,
+          "actual": "2026-12-31T23:59:59.999900",
+          "expected": "2026-12-31T23:59:59.999900"
+        },
+        {
+          "input": 3,
+          "actual": "2026-12-31T23:59:59.999000",
+          "expected": "2026-12-31T23:59:59.999000"
+        },
+        {
+          "input": 5,
+          "actual": "2026-12-31T23:59:59.999990",
+          "expected": "2026-12-31T23:59:59.999990"
+        },
+        {
+          "input": 8,
+          "actual": "2027-01-01T00:00:00.000000",
+          "expected": "2027-01-01T00:00:00.000000"
+        }
+      ],
+      "sweep": {
+        "start": 1,
+        "stop_exclusive": 10,
+        "count": 9,
+        "differences": []
+      }
+    }
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "phase": "before",
+  "versions": {
+    "babel": "2.18.0",
+    "arrow": "0.14.5",
+    "casepeel": "0.1.0",
+    "pybot": "7d63c7fbebb44c7e466e5c8b5c1f341ab767929e"
+  },
+  "runs": {
+    "PyBot": {
+      "seeds": [
+        0,
+        10,
+        20
+      ],
+      "search": {
+        "tried": 15,
+        "skipped": 1,
+        "seeds_checked": 3,
+        "seed": [
+          20
+        ],
+        "first": {
+          "args": [
+            40
+          ],
+          "expected": "3:40pm here is 9.10pm in Delhi.",
+          "actual": "3:40pm here is 8.70pm in Delhi.",
+          "error": null
+        },
+        "difference": {
+          "args": [
+            30
+          ],
+          "expected": "3:30pm here is 9pm in Delhi.",
+          "actual": "3:30pm here is 8.60pm in Delhi.",
+          "error": null
+        },
+        "reductions": 1
+      },
+      "trace": [
+        {
+          "input": 0,
+          "actual": "3:00pm here is 8.30pm in Delhi.",
+          "expected": "3:00pm here is 8.30pm in Delhi."
+        },
+        {
+          "input": 10,
+          "actual": "3:10pm here is 8.40pm in Delhi.",
+          "expected": "3:10pm here is 8.40pm in Delhi."
+        },
+        {
+          "input": 20,
+          "actual": "3:20pm here is 8.50pm in Delhi.",
+          "expected": "3:20pm here is 8.50pm in Delhi."
+        },
+        {
+          "input": 1,
+          "actual": "3:01pm here is 8.31pm in Delhi.",
+          "expected": "3:01pm here is 8.31pm in Delhi."
+        },
+        {
+          "input": 9,
+          "actual": "3:09pm here is 8.39pm in Delhi.",
+          "expected": "3:09pm here is 8.39pm in Delhi."
+        },
+        {
+          "input": 19,
+          "actual": "3:19pm here is 8.49pm in Delhi.",
+          "expected": "3:19pm here is 8.49pm in Delhi."
+        },
+        {
+          "input": 11,
+          "actual": "3:11pm here is 8.41pm in Delhi.",
+          "expected": "3:11pm here is 8.41pm in Delhi."
+        },
+        {
+          "input": 21,
+          "actual": "3:21pm here is 8.51pm in Delhi.",
+          "expected": "3:21pm here is 8.51pm in Delhi."
+        },
+        {
+          "input": 40,
+          "actual": "3:40pm here is 8.70pm in Delhi.",
+          "expected": "3:40pm here is 9.10pm in Delhi."
+        },
+        {
+          "input": 30,
+          "actual": "3:30pm here is 8.60pm in Delhi.",
+          "expected": "3:30pm here is 9pm in Delhi."
+        },
+        {
+          "input": 15,
+          "actual": "3:15pm here is 8.45pm in Delhi.",
+          "expected": "3:15pm here is 8.45pm in Delhi."
+        },
+        {
+          "input": 23,
+          "actual": "3:23pm here is 8.53pm in Delhi.",
+          "expected": "3:23pm here is 8.53pm in Delhi."
+        },
+        {
+          "input": 27,
+          "actual": "3:27pm here is 8.57pm in Delhi.",
+          "expected": "3:27pm here is 8.57pm in Delhi."
+        },
+        {
+          "input": 29,
+          "actual": "3:29pm here is 8.59pm in Delhi.",
+          "expected": "3:29pm here is 8.59pm in Delhi."
+        }
+      ],
+      "sweep": {
+        "start": 0,
+        "stop_exclusive": 60,
+        "count": 60,
+        "differences": [
+          {
+            "input": 30,
+            "expected": "3:30pm here is 9pm in Delhi.",
+            "actual": "3:30pm here is 8.60pm in Delhi."
+          },
+          {
+            "input": 31,
+            "expected": "3:31pm here is 9.01pm in Delhi.",
+            "actual": "3:31pm here is 8.61pm in Delhi."
+          },
+          {
+            "input": 32,
+            "expected": "3:32pm here is 9.02pm in Delhi.",
+            "actual": "3:32pm here is 8.62pm in Delhi."
+          },
+          {
+            "input": 33,
+            "expected": "3:33pm here is 9.03pm in Delhi.",
+            "actual": "3:33pm here is 8.63pm in Delhi."
+          },
+          {
+            "input": 34,
+            "expected": "3:34pm here is 9.04pm in Delhi.",
+            "actual": "3:34pm here is 8.64pm in Delhi."
+          },
+          {
+            "input": 35,
+            "expected": "3:35pm here is 9.05pm in Delhi.",
+            "actual": "3:35pm here is 8.65pm in Delhi."
+          },
+          {
+            "input": 36,
+            "expected": "3:36pm here is 9.06pm in Delhi.",
+            "actual": "3:36pm here is 8.66pm in Delhi."
+          },
+          {
+            "input": 37,
+            "expected": "3:37pm here is 9.07pm in Delhi.",
+            "actual": "3:37pm here is 8.67pm in Delhi."
+          },
+          {
+            "input": 38,
+            "expected": "3:38pm here is 9.08pm in Delhi.",
+            "actual": "3:38pm here is 8.68pm in Delhi."
+          },
+          {
+            "input": 39,
+            "expected": "3:39pm here is 9.09pm in Delhi.",
+            "actual": "3:39pm here is 8.69pm in Delhi."
+          },
+          {
+            "input": 40,
+            "expected": "3:40pm here is 9.10pm in Delhi.",
+            "actual": "3:40pm here is 8.70pm in Delhi."
+          },
+          {
+            "input": 41,
+            "expected": "3:41pm here is 9.11pm in Delhi.",
+            "actual": "3:41pm here is 8.71pm in Delhi."
+          },
+          {
+            "input": 42,
+            "expected": "3:42pm here is 9.12pm in Delhi.",
+            "actual": "3:42pm here is 8.72pm in Delhi."
+          },
+          {
+            "input": 43,
+            "expected": "3:43pm here is 9.13pm in Delhi.",
+            "actual": "3:43pm here is 8.73pm in Delhi."
+          },
+          {
+            "input": 44,
+            "expected": "3:44pm here is 9.14pm in Delhi.",
+            "actual": "3:44pm here is 8.74pm in Delhi."
+          },
+          {
+            "input": 45,
+            "expected": "3:45pm here is 9.15pm in Delhi.",
+            "actual": "3:45pm here is 8.75pm in Delhi."
+          },
+          {
+            "input": 46,
+            "expected": "3:46pm here is 9.16pm in Delhi.",
+            "actual": "3:46pm here is 8.76pm in Delhi."
+          },
+          {
+            "input": 47,
+            "expected": "3:47pm here is 9.17pm in Delhi.",
+            "actual": "3:47pm here is 8.77pm in Delhi."
+          },
+          {
+            "input": 48,
+            "expected": "3:48pm here is 9.18pm in Delhi.",
+            "actual": "3:48pm here is 8.78pm in Delhi."
+          },
+          {
+            "input": 49,
+            "expected": "3:49pm here is 9.19pm in Delhi.",
+            "actual": "3:49pm here is 8.79pm in Delhi."
+          },
+          {
+            "input": 50,
+            "expected": "3:50pm here is 9.20pm in Delhi.",
+            "actual": "3:50pm here is 8.80pm in Delhi."
+          },
+          {
+            "input": 51,
+            "expected": "3:51pm here is 9.21pm in Delhi.",
+            "actual": "3:51pm here is 8.81pm in Delhi."
+          },
+          {
+            "input": 52,
+            "expected": "3:52pm here is 9.22pm in Delhi.",
+            "actual": "3:52pm here is 8.82pm in Delhi."
+          },
+          {
+            "input": 53,
+            "expected": "3:53pm here is 9.23pm in Delhi.",
+            "actual": "3:53pm here is 8.83pm in Delhi."
+          },
+          {
+            "input": 54,
+            "expected": "3:54pm here is 9.24pm in Delhi.",
+            "actual": "3:54pm here is 8.84pm in Delhi."
+          },
+          {
+            "input": 55,
+            "expected": "3:55pm here is 9.25pm in Delhi.",
+            "actual": "3:55pm here is 8.85pm in Delhi."
+          },
+          {
+            "input": 56,
+            "expected": "3:56pm here is 9.26pm in Delhi.",
+            "actual": "3:56pm here is 8.86pm in Delhi."
+          },
+          {
+            "input": 57,
+            "expected": "3:57pm here is 9.27pm in Delhi.",
+            "actual": "3:57pm here is 8.87pm in Delhi."
+          },
+          {
+            "input": 58,
+            "expected": "3:58pm here is 9.28pm in Delhi.",
+            "actual": "3:58pm here is 8.88pm in Delhi."
+          },
+          {
+            "input": 59,
+            "expected": "3:59pm here is 9.29pm in Delhi.",
+            "actual": "3:59pm here is 8.89pm in Delhi."
+          }
+        ]
+      }
+    },
+    "Babel": {
+      "seeds": [
+        2,
+        4,
+        6
+      ],
+      "search": {
+        "tried": 13,
+        "skipped": 2,
+        "seeds_checked": 3,
+        "seed": [
+          6
+        ],
+        "first": {
+          "args": [
+            12
+          ],
+          "expected": "00:00",
+          "actual": "12:00",
+          "error": null
+        },
+        "difference": {
+          "args": [
+            12
+          ],
+          "expected": "00:00",
+          "actual": "12:00",
+          "error": null
+        },
+        "reductions": 0
+      },
+      "trace": [
+        {
+          "input": 2,
+          "actual": "02:00",
+          "expected": "02:00"
+        },
+        {
+          "input": 4,
+          "actual": "04:00",
+          "expected": "04:00"
+        },
+        {
+          "input": 6,
+          "actual": "06:00",
+          "expected": "06:00"
+        },
+        {
+          "input": 1,
+          "actual": "01:00",
+          "expected": "01:00"
+        },
+        {
+          "input": 3,
+          "actual": "03:00",
+          "expected": "03:00"
+        },
+        {
+          "input": 5,
+          "actual": "05:00",
+          "expected": "05:00"
+        },
+        {
+          "input": 7,
+          "actual": "07:00",
+          "expected": "07:00"
+        },
+        {
+          "input": 8,
+          "actual": "08:00",
+          "expected": "08:00"
+        },
+        {
+          "input": 12,
+          "actual": "12:00",
+          "expected": "00:00"
+        },
+        {
+          "input": 9,
+          "actual": "09:00",
+          "expected": "09:00"
+        },
+        {
+          "input": 11,
+          "actual": "11:00",
+          "expected": "11:00"
+        }
+      ],
+      "sweep": {
+        "start": 1,
+        "stop_exclusive": 13,
+        "count": 12,
+        "differences": [
+          {
+            "input": 12,
+            "expected": "00:00",
+            "actual": "12:00"
+          }
+        ]
+      }
+    },
+    "Arrow": {
+      "seeds": [
+        1,
+        2,
+        4
+      ],
+      "search": {
+        "tried": 10,
+        "skipped": 2,
+        "seeds_checked": 3,
+        "seed": [
+          4
+        ],
+        "first": {
+          "args": [
+            8
+          ],
+          "expected": "2027-01-01T00:00:00.000000",
+          "actual": null,
+          "error": "ValueError"
+        },
+        "difference": {
+          "args": [
+            7
+          ],
+          "expected": "2027-01-01T00:00:00.000000",
+          "actual": null,
+          "error": "ValueError"
+        },
+        "reductions": 1
+      },
+      "trace": [
+        {
+          "input": 1,
+          "actual": "2026-12-31T23:59:59.900000",
+          "expected": "2026-12-31T23:59:59.900000"
+        },
+        {
+          "input": 2,
+          "actual": "2026-12-31T23:59:59.990000",
+          "expected": "2026-12-31T23:59:59.990000"
+        },
+        {
+          "input": 4,
+          "actual": "2026-12-31T23:59:59.999900",
+          "expected": "2026-12-31T23:59:59.999900"
+        },
+        {
+          "input": 3,
+          "actual": "2026-12-31T23:59:59.999000",
+          "expected": "2026-12-31T23:59:59.999000"
+        },
+        {
+          "input": 5,
+          "actual": "2026-12-31T23:59:59.999990",
+          "expected": "2026-12-31T23:59:59.999990"
+        },
+        {
+          "input": 8,
+          "exception": "ValueError",
+          "expected": "2027-01-01T00:00:00.000000"
+        },
+        {
+          "input": 6,
+          "actual": "2026-12-31T23:59:59.999999",
+          "expected": "2026-12-31T23:59:59.999999"
+        },
+        {
+          "input": 7,
+          "exception": "ValueError",
+          "expected": "2027-01-01T00:00:00.000000"
+        }
+      ],
+      "sweep": {
+        "start": 1,
+        "stop_exclusive": 10,
+        "count": 9,
+        "differences": [
+          {
+            "input": 7,
+            "expected": "2027-01-01T00:00:00.000000",
+            "exception": "ValueError"
+          },
+          {
+            "input": 8,
+            "expected": "2027-01-01T00:00:00.000000",
+            "exception": "ValueError"
+          },
+          {
+            "input": 9,
+            "expected": "2027-01-01T00:00:00.000000",
+            "exception": "ValueError"
+          }
+        ]
+      }
+    }
+  }
+}
